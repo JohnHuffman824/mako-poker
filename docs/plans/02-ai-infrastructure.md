@@ -24,21 +24,21 @@ Create a comprehensive AI development infrastructure adapted from PlaySmith's ma
 
 ## Decisions Log
 
-| Question | Decision | Rationale |
-|----------|----------|-----------|
-| Context engineering doc location | `docs/guides/context-engineering.md` | Same path as PlaySmith for consistency |
-| Research docs to port | Visual design research + style guide foundations | Cross-project value for mobile UI |
-| CLAUDE.md approach | Full rewrite from scratch | Post-cleanup, ~70% of current content is stale |
-| Commands priority | brainstorm, write-plan, execute-plan, tdd, debug, commit, session-summary, context-audit | Based on actual usage patterns |
-| Intelligent compact | Include but lower priority | User doesn't use it much |
-| Verify command | Include but lower priority | User doesn't use it much |
-| TDD enforcement | Strict — AI must reference TDD rule automatically | Core development methodology |
-| Domain-specific rules | Create `poker-domain.md` and `llm-integration.md` with clear purpose, context-audit them | Needed before Plan 3 features |
+| Question | Decision                                                                                           | Rationale |
+|----------|----------------------------------------------------------------------------------------------------|-----------|
+| Context engineering doc location | `docs/guides/context-engineering.md`                                                               | Same path as PlaySmith for consistency |
+| Research docs to port | Visual design research + style guide foundations                                                   | Cross-project value for mobile UI |
+| CLAUDE.md approach | Full rewrite from sciratch                                                                         | Post-cleanup, ~70% of current content is stale |
+| Commands priority | brainstorm, write-plan, execute-plan, tdd, debug, commit, session-summary, context-audit           | Based on actual usage patterns |
+| Intelligent compact | Include but lower priority                                                                         | User doesn't use it much |
+| Verify command | Include but lower priority                                                                         | User doesn't use it much |
+| TDD enforcement | Strict — AI must reference TDD rule automatically                                                  | Core development methodology |
+| Domain-specific rules | Create `poker-domain.md` and `llm-integration.md` with clear purpose, context-audit them           | Needed before Plan 3 features |
 | Agents to port | General-purpose only (codebase-analyzer, test-generator, test-fixer, file-reviewer, doc-navigator) | Skip PlaySmith-specific (block-*, frontend-design) |
-| Plugin set | Same as PlaySmith | Proven configuration |
-| Lessons infrastructure | Yes — full lessons-to-rules pipeline | Prevents repeated mistakes |
-| Style guide | Port and adapt PlaySmith's visual design research + style foundations | Applicable to mobile UI |
-| All artifacts | Must pass context engineering guide validation | Quality gate for every file we create |
+| Plugin set | Same as PlaySmith                                                                                  | Proven configuration |
+| Lessons infrastructure | Yes — full lessons-to-rules pipeline                                                               | Prevents repeated mistakes |
+| Style guide | Port and adapt PlaySmith's visual design research + style foundations                              | Applicable to mobile UI |
+| All artifacts | Must pass context engineering guide validation                                                     | Quality gate for every file we create |
 
 ## Guiding Principle
 
